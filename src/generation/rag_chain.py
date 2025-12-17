@@ -3,7 +3,7 @@
 import time
 from typing import Dict, List, Optional, Any
 
-from langchain.schema import Document
+from langchain_core.documents import Document
 
 from ..retrieval.retriever import EnterpriseRetriever
 from .llm_client import AzureLLMClient

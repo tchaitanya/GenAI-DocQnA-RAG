@@ -4,7 +4,7 @@ from typing import List
 import time
 
 from openai import AzureOpenAI
-from langchain.schema import Document
+from langchain_core.documents import Document
 
 from ..config import get_config
 from ..utils.logger import get_logger

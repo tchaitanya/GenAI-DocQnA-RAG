@@ -11,7 +11,7 @@ from langchain_community.document_loaders import (
     UnstructuredMarkdownLoader,
     UnstructuredHTMLLoader
 )
-from langchain.schema import Document
+from langchain_core.documents import Document
 
 from ..utils.logger import get_logger
 

@@ -1,8 +1,8 @@
 """LangChain retriever wrapper for Azure AI Search."""
 
 from typing import List, Optional
-from langchain.schema import Document
-from langchain.schema.retriever import BaseRetriever
+from langchain_core.documents import Document
+from langchain_core.retrievers import BaseRetriever
 
 from ..ingestion.embedder import Embedder
 from .search_client import AzureSearchRetriever

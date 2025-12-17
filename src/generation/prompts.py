@@ -1,7 +1,7 @@
 """Prompt templates for RAG system."""
 
 from typing import List, Dict
-from langchain.prompts import ChatPromptTemplate, PromptTemplate
+from langchain_core.prompts import ChatPromptTemplate, PromptTemplate
 
 from ..config import get_config
 

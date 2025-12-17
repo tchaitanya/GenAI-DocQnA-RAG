@@ -1,12 +1,12 @@
 """Text splitting strategies for document chunking."""
 
 from typing import List, Optional
-from langchain.text_splitter import (
+from langchain_text_splitters import (
     RecursiveCharacterTextSplitter,
     CharacterTextSplitter,
     TokenTextSplitter
 )
-from langchain.schema import Document
+from langchain_core.documents import Document
 
 from ..utils.logger import get_logger
 from ..config import get_config
